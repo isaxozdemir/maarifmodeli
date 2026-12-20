@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-crimson: #dd3209;
+  --color-crimson-dark: #ae191b;
+  --color-crimson-deep: #ad2317;
+  --color-banner: #bf4c37;
+  --color-coral: #ff6b4a;
+  --color-navy: #102a49;
+  --color-slate-blue: #445890;
+  --color-ink: #273444;
+  --color-ink-muted: #555e6b;
+  --color-gold: #f18826;
+  --color-ivory: #fcf8f4;
+  --color-ice: #f6f8fc;
+  --color-stone: #f0efeb;
+  --color-line: #d6dee1;
+
+  --font-sans: var(--font-work), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-ubuntu), var(--font-work), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-work), ui-sans-serif, system-ui, sans-serif;
+  color: #273444;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-ubuntu), var(--font-work), ui-sans-serif, sans-serif;
+}
+
+/* Signature tymm.meb.gov.tr geometric crimson banner */
+.tymm-banner {
+  background-color: #bf4c37;
+  background-image:
+    radial-gradient(circle at 82% 28%, rgba(255, 107, 74, 0.32) 0%, transparent 45%),
+    radial-gradient(circle at 12% 85%, rgba(16, 42, 73, 0.25) 0%, transparent 42%),
+    linear-gradient(125deg, #9e2a1e 0%, #bf4c37 52%, #dd3209 100%);
+  position: relative;
+}
+
+.tymm-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.09;
+  background-image:
+    linear-gradient(30deg, #ffffff 12%, transparent 12.5%, transparent 87%, #ffffff 87.5%, #ffffff),
+    linear-gradient(150deg, #ffffff 12%, transparent 12.5%, transparent 87%, #ffffff 87.5%, #ffffff),
+    linear-gradient(30deg, #ffffff 12%, transparent 12.5%, transparent 87%, #ffffff 87.5%, #ffffff),
+    linear-gradient(150deg, #ffffff 12%, transparent 12.5%, transparent 87%, #ffffff 87.5%, #ffffff),
+    linear-gradient(60deg, rgba(255, 255, 255, 0.55) 25%, transparent 25.5%, transparent 75%, rgba(255, 255, 255, 0.55) 75%, rgba(255, 255, 255, 0.55));
+  background-size: 56px 98px;
+  background-position: 0 0, 0 0, 28px 49px, 28px 49px, 0 0;
+}
+
+/* Signature eyebrow and section title */
+.home-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #dd3209;
+  margin-bottom: 6px;
+}
+
+.home-eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  border-radius: 2px;
+  background: #dd3209;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.home-title {
+  margin: 0;
+  font-family: var(--font-ubuntu), var(--font-work), sans-serif;
+  font-size: clamp(1.5rem, 2.4vw, 2.15rem);
+  font-weight: 700;
+  color: #102a49;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+}
+
+/* Koklerden Gelecege CTA gradient */
+.koklerden-band {
+  background:
+    radial-gradient(circle at 90% 20%, rgba(241, 136, 38, 0.25), transparent 45%),
+    linear-gradient(135deg, #3a1f1c 0%, #7d2517 48%, #dd3209 100%);
+}
+
+/* Subtle dot pattern for hero/model cards */
+.seljuk-dots {
+  background-image: radial-gradient(rgba(16, 42, 73, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Clean Markdown Article Prose */
+.article-prose {
+  color: #273444;
+  font-size: 1.03rem;
+  line-height: 1.78;
+}
+
+.article-prose h2 {
+  font-family: var(--font-ubuntu), var(--font-work), sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #102a49;
+  margin-top: 2.3rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid #f0efeb;
+  scroll-margin-top: 100px;
+}
+
+.article-prose h3 {
+  font-family: var(--font-ubuntu), var(--font-work), sans-serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #102a49;
+  margin-top: 1.6rem;
+  margin-bottom: 0.55rem;
+  scroll-margin-top: 100px;
+}
+
+.article-prose p {
+  margin-bottom: 1.05rem;
+}
+
+.article-prose ul,
+.article-prose ol {
+  margin: 0.8rem 0 1.25rem;
+  padding-left: 1.4rem;
+}
+
+.article-prose ul {
+  list-style-type: disc;
+}
+
+.article-prose ol {
+  list-style-type: decimal;
+}
+
+.article-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.article-prose li::marker {
+  color: #dd3209;
+  font-weight: 700;
+}
+
+.article-prose strong {
+  color: #102a49;
+  font-weight: 600;
+}
+
+.article-prose a {
+  color: #ae191b;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(221, 50, 9, 0.35);
+  text-underline-offset: 3px;
+}
+
+.article-prose a:hover {
+  color: #dd3209;
+  text-decoration-color: #dd3209;
+}
+
+.article-prose blockquote {
+  margin: 1.4rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #dd3209;
+  background: #fcf8f4;
+  border-radius: 0 12px 12px 0;
+  color: #273444;
+}
+
+.article-prose code {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.88em;
+  background: #f6f8fc;
+  color: #102a49;
+  padding: 0.14rem 0.42rem;
+  border-radius: 6px;
+  border: 1px solid #d6dee1;
+}
+
+.article-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.45rem 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  display: block;
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.article-prose thead {
+  background: #102a49;
+  color: #ffffff;
+}
+
+.article-prose th {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.72rem 0.9rem;
+  border: 1px solid #102a49;
+  white-space: nowrap;
+}
+
+.article-prose td {
+  padding: 0.68rem 0.9rem;
+  border: 1px solid #d6dee1;
+  vertical-align: top;
+}
+
+.article-prose tbody tr:nth-child(even) {
+  background: #f6f8fc;
+}
+
+.article-prose tbody tr:hover {
+  background: #fcf8f4;
+}
+
+.article-prose hr {
+  border: 0;
+  border-top: 1px solid #d6dee1;
+  margin: 2rem 0;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-area {
+    box-shadow: none !important;
+    border: 1px solid #cccccc !important;
+  }
+}
